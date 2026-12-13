@@ -57,7 +57,8 @@ uv run --locked ruff check src tests
 The test suite covers known solutions, reference comparisons, fitted-state
 and input contracts, deterministic seeds, and notebook structure. GitHub
 Actions is configured to install the locked dependencies and run these
-checks on pushes and pull requests. The notebooks record their split and
+checks on pushes and pull requests. CI also executes all five notebooks
+in a clean checkout. The notebooks record their split and
 model seeds and fit preprocessing on training data before using held-out
 rows. See [data provenance](data/README.md) for source citations, licensing,
 and loader details.

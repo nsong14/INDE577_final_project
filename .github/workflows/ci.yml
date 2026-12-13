@@ -14,3 +14,5 @@ jobs:
       - run: uv sync --locked
       - run: uv run --locked ruff check src tests
       - run: uv run --locked pytest -q
+      - name: Execute teaching notebooks
+        run: uv run --locked jupyter nbconvert --to notebook --execute --output-dir executed examples/*.ipynb
